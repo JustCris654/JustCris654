@@ -8,13 +8,13 @@ I’m building TransitMesh, a journey planner with a Rust routing engine and a n
 </picture>
 
 [**TransitMesh**](https://github.com/JustCris654/TransitMesh)  
-Plan trips across bus and rail networks using your own timetable data.
+A federated public transport planner with decentralized timetable data. A shared routing engine connects services across operators.
 
 [**TransitMesh for iOS**](https://github.com/JustCris654/TransitMesh-iOS)  
-Find nearby stops, check live departures and follow a route on your iPhone.
+A native SwiftUI app for iPhone and iPad that connects to your TransitMesh server for live departures, trip planning and step-by-step directions.
 
 [**Schisaciaccole**](https://github.com/JustCris654/Schisaciaccole)  
-Split the time left in a stand-up between speakers.
+A countdown timer for time-boxed Scrum ceremonies.
 
 <br clear="right">
 
