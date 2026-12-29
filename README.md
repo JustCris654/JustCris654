@@ -18,4 +18,9 @@ A countdown timer for time-boxed Scrum ceremonies.
 
 <br clear="right">
 
+### Open source
+
+- OpenTripPlanner: added [vehicle rental queries by bounding box](https://github.com/opentripplanner/OpenTripPlanner/pull/6186) and [fuel and range fields](https://github.com/opentripplanner/OpenTripPlanner/pull/6272) to the GTFS GraphQL API.
+- Open Data Hub: added [pagination for Pelias POI downloads](https://github.com/noi-techpark/opendatahub-mentor-otp/pull/367).
+
 [LinkedIn](https://www.linkedin.com/in/cristian-scapin-9aa977212/)
